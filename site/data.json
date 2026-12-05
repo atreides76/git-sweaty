@@ -2339,6 +2339,15 @@
       "type": "Walk",
       "url": "https://connect.garmin.com/modern/activity/25153453968",
       "year": 2026
+    },
+    {
+      "date": "2026-12-05",
+      "hour": 14,
+      "name": "Sisli Walking",
+      "subtype": "walking",
+      "type": "Walk",
+      "url": "https://connect.garmin.com/modern/activity/25302477058",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -4379,6 +4388,15 @@
           "distance": 7584.77978515625,
           "elevation_gain": 52.21999999880791,
           "moving_time": 2409.0
+        },
+        "2026-12-05": {
+          "activity_ids": [
+            "25302477058"
+          ],
+          "count": 1,
+          "distance": 6619.93017578125,
+          "elevation_gain": 87.37999999523163,
+          "moving_time": 7785.0
         }
       },
       "resort_skiing": {
@@ -4452,7 +4470,7 @@
     }
   },
   "garmin_profile_url": "https://connect.garmin.com/modern/profile/ac65a509-aed0-45a9-ae6d-a9c6b35aa092",
-  "generated_at": "2026-12-04T22:22:40.601365+00:00",
+  "generated_at": "2026-12-05T22:11:56.522262+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://connect.garmin.com/modern/profile/ac65a509-aed0-45a9-ae6d-a9c6b35aa092",
   "repo": "atreides76/git-sweaty",
