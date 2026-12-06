@@ -3391,5 +3391,31 @@
     "start_date_local": "2026-12-05T14:54:42",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 1647.6300048828125,
+    "elevation_gain": 24.930000007152557,
+    "id": "25306350069",
+    "moving_time": 1179.0,
+    "name": "Sisli Walking",
+    "raw_activity_type": "walking",
+    "raw_type": "walking",
+    "start_date_local": "2026-12-06T09:24:17",
+    "type": "Walk",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 5359.2001953125,
+    "elevation_gain": 120.9200000166893,
+    "id": "25313223697",
+    "moving_time": 3328.0,
+    "name": "Sisli Walking",
+    "raw_activity_type": "walking",
+    "raw_type": "walking",
+    "start_date_local": "2026-12-06T13:03:31",
+    "type": "Walk",
+    "year": 2026
   }
 ]
