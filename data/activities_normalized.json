@@ -3417,5 +3417,18 @@
     "start_date_local": "2026-12-06T13:03:31",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-09",
+    "distance": 7017.10009765625,
+    "elevation_gain": 103.14000000059605,
+    "id": "25345959412",
+    "moving_time": 4817.0,
+    "name": "Sisli Walking",
+    "raw_activity_type": "walking",
+    "raw_type": "walking",
+    "start_date_local": "2026-12-09T19:35:45",
+    "type": "Walk",
+    "year": 2026
   }
 ]
